@@ -1,26 +1,76 @@
 @import "tailwindcss";
 
+/* =========================================================
+   CALM LEARNROOM — Design Tokens & Global Styles
+   ========================================================= */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Core palette — calm, soft, beginner-friendly */
+  --background:   #f8fafc;  /* slate-50 */
+  --foreground:   #0f172a;  /* slate-900 */
+  --surface:      #ffffff;
+  --border:       #e2e8f0;  /* slate-200 */
+  --muted:        #64748b;  /* slate-500 */
+  --muted-bg:     #f1f5f9;  /* slate-100 */
+
+  /* Brand accent — teal / calm green */
+  --accent:       #0d9488;  /* teal-600 */
+  --accent-hover: #0f766e;  /* teal-700 */
+  --accent-light: #ccfbf1;  /* teal-100 */
+
+  /* Danger */
+  --danger:       #e11d48;  /* rose-600 */
+  --danger-light: #fff1f2;  /* rose-50 */
+
+  /* Fonts */
+  --font-sans:    var(--font-inter), system-ui, -apple-system, sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/* Remove forced dark-mode override from scaffold default */
 body {
-  background: var(--background);
+  font-family: var(--font-sans);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* =========================================================
+   NEXTEC PAGE — Pixel/Brutalist Font Utilities
+   The Press Start 2P and Space Mono variables are injected
+   locally inside /nextec/page.tsx and scoped there.
+   ========================================================= */
+.font-press-start {
+  font-family: var(--font-press-start), monospace;
+}
+
+.font-space-mono {
+  font-family: var(--font-space-mono), monospace;
+}
+
+/* =========================================================
+   UTILITY HELPERS
+   ========================================================= */
+
+/* Smooth focus ring for accessibility */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Consistent scrollbar style (WebKit) */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--muted-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1; /* slate-300 */
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8; /* slate-400 */
 }
