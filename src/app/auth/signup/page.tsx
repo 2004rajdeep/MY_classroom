@@ -73,7 +73,7 @@ export default function Signup() {
 
       // 4. Auto-redirect based on role
       if (role === "student") {
-        router.push("/student/classes");
+        router.push("/student");
       } else {
         router.push("/teacher/classes");
       }
