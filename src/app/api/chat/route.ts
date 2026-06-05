@@ -74,9 +74,8 @@ export async function GET(request: Request) {
     if (error) throw error;
 
     return NextResponse.json({ messages: messages || [] });
-  } catch (err: unknown) {
-    const message = err instanceof Error ? err.message : "Server error.";
-    return NextResponse.json({ error: message }, { status: 500 });
+  } catch (err: any) {
+    return NextResponse.json({ error: err.message || "Server error." }, { status: 500 });
   }
 }
 
@@ -155,8 +154,7 @@ export async function POST(request: Request) {
     if (error) throw error;
 
     return NextResponse.json({ message: insertedMsg });
-  } catch (err: unknown) {
-    const message = err instanceof Error ? err.message : "Server error.";
-    return NextResponse.json({ error: message }, { status: 500 });
+  } catch (err: any) {
+    return NextResponse.json({ error: err.message || "Server error." }, { status: 500 });
   }
 }
