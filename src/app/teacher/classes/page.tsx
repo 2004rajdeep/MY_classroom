@@ -43,7 +43,7 @@ export default async function TeacherClasses() {
   }
 
   if (profile.role !== "teacher") {
-    redirect("/student/classes?error=role-mismatch");
+    redirect("/student?error=role-mismatch");
   }
 
   // 3. Fetch classes

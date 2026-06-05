@@ -43,7 +43,7 @@ export default async function ClassLayout({
       .single();
 
     if (!enrollment) {
-      redirect("/student/classes?error=access-denied");
+      redirect("/student/classroom?error=access-denied");
     }
   } else if (profile.role === "teacher") {
     // Verify ownership

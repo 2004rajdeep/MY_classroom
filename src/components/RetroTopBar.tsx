@@ -26,7 +26,7 @@ export const RetroTopBar: React.FC<RetroTopBarProps> = ({
         {showNav && (
           <div className="hidden md:flex gap-6">
             <Link
-              href="/student/classes"
+              href="/student/classroom"
               className="font-space-mono text-nav-link text-[13px] uppercase tracking-widest hover:opacity-70 transition-opacity"
             >
               Study Rooms

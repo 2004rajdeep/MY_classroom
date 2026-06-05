@@ -135,19 +135,19 @@ export default function StudentDashboard() {
           {/* 3. My Situation */}
           <button
             onClick={() => router.push("/student/situation")}
-            className="card-retro bg-white p-8 text-left hover:bg-[#fff8f0] cursor-pointer opacity-70"
+            className="card-retro bg-white p-8 text-left hover:bg-[#fff8f0] cursor-pointer"
           >
             <div className="flex items-center gap-4 mb-4">
               <BarChart3 size={32} className="text-[#d4614a]" />
-              <span className="font-press-start text-[14px] uppercase">
-                Situation
+              <span className="font-press-start text-[14px] uppercase leading-relaxed">
+                My Performance Tracker
               </span>
             </div>
             <p className="font-space-mono text-[10px] opacity-70 leading-relaxed">
-              Your learning progress, performance analytics, and growth insights. Coming soon.
+              Your learning progress, performance analytics, and AI-driven growth insights.
             </p>
-            <div className="mt-6 font-space-mono text-[9px] text-[#999] font-bold">
-              [FUTURE]
+            <div className="mt-6 font-space-mono text-[9px] text-[#d4614a] font-bold">
+              → ENTER
             </div>
           </button>
         </div>

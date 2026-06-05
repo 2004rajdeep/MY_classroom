@@ -335,7 +335,7 @@ export default function LiveClassroom({ params: paramsPromise }: { params: Promi
       <div className="fixed top-0 left-0 right-0 z-50 bg-[#f0ebe3] border-b-[1.5px] border-[#1a1a1a] px-6 py-3">
         <div className="flex justify-between items-center">
           <div className="flex items-center gap-3">
-            <button onClick={() => router.push(profile?.role === "student" ? "/student/classes" : "/teacher/classes")} className="font-space-mono text-[14px]">←</button>
+            <button onClick={() => router.push(profile?.role === "student" ? "/student/classroom" : "/teacher/classes")} className="font-space-mono text-[14px]">←</button>
             <div className="flex flex-col gap-0.5">
               <span className="font-space-mono text-[9px] opacity-40 uppercase">{classSubject}</span>
               <span className="font-press-start text-[12px]">{classTitle}</span>

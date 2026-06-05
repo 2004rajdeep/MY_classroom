@@ -48,7 +48,7 @@ export default function Login() {
 
       // 3. Redirect based on role
       if (profile.role === "student") {
-        router.push("/student/classes");
+        router.push("/student");
       } else if (profile.role === "teacher") {
         router.push("/teacher/classes");
       } else {

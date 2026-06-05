@@ -52,7 +52,7 @@ export const RetroStudyRoom: React.FC<RetroStudyRoomProps> = ({
           {/* Left: Logo + Class Info */}
           <div className="flex items-center gap-6">
             <Link
-              href="/student/classes"
+              href="/student/classroom"
               className="font-press-start text-headline-sm text-[12px] hover:opacity-70 transition-opacity"
             >
               CALM<span className="text-nxt-red ml-1">■</span>

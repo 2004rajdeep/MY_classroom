@@ -54,7 +54,7 @@ export default function CalmNavbar() {
       <div className="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
         {/* Branding */}
         <Link 
-          href={profile ? (profile.role === "student" ? "/student/classes" : "/teacher/classes") : "/"} 
+          href={profile ? (profile.role === "student" ? "/student" : "/teacher/classes") : "/"} 
           className="flex items-center gap-2 group"
         >
           <div className="w-8 h-8 rounded-lg bg-teal-600 group-hover:bg-teal-700 flex items-center justify-center transition-all">

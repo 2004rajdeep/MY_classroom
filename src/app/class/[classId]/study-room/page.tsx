@@ -281,7 +281,7 @@ export default function StudyRoom({ params: paramsPromise }: { params: Promise<{
           {/* Left: Back + Class Info */}
           <div className="flex items-center gap-4">
             <button
-              onClick={() => router.push(profile?.role === "student" ? "/student/classes" : "/teacher/classes")}
+              onClick={() => router.push(profile?.role === "student" ? "/student/classroom" : "/teacher/classes")}
               className="font-space-mono text-[16px] hover:opacity-70 transition-opacity"
             >
               ←
